@@ -1,0 +1,72 @@
+body {
+    background-color: #f8f9fa;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.section-container {
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+.section-header {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #4a90e2;
+    padding-bottom: 10px;
+}
+
+.section-header i {
+    margin-right: 10px;
+    color: #4a90e2;
+}
+
+.section-header h2 {
+    margin: 0;
+    color: #4a90e2;
+    font-size: 1.5rem;
+}
+
+.form-section {
+    background-color: #f1f5f9;
+    border-radius: 8px;
+    padding: 20px;
+}
+
+.table-section {
+    overflow-x: auto;
+}
+
+.action-buttons .btn {
+    margin-right: 5px;
+}
+.table-section {
+    max-height: calc(100vh - 400px); /* Ajustez cette valeur selon vos besoins */
+    overflow-y: auto;
+}
+
+.table-responsive {
+    overflow-x: auto;
+}
+
+@media (max-width: 768px) {
+    .section-container {
+        padding: 10px;
+    }
+}
+.btn-secondary {
+    background-color: #6c757d;
+    border-color: #6c757d;
+    color: white;
+    transition: all 0.3s ease;
+}
+
+.btn-secondary:hover {
+    background-color: #5a6268;
+    border-color: #545b62;
+    transform: translateY(-2px);
+}
+
